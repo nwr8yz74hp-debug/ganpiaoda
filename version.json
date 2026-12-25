@@ -1,8 +1,8 @@
 {
- "versionCode": 7,
- "versionName": "1.6",
- "apkUrl": "https://github.com/nwr8yz74hp-debug/ganpiaoda/releases/download/v1.6/ganpiaoda.apk",
- "notes": "键盘不再挡输入框（弹出时输入框自动抬高）；新增发图片：聊天页点「＋图」选图发给羊多力。",
+ "versionCode": 8,
+ "versionName": "1.7",
+ "apkUrl": "https://github.com/nwr8yz74hp-debug/ganpiaoda/releases/download/v1.7/ganpiaoda.apk",
+ "notes": "修复聊天输入框被挤成竖条：输入框恢复横宽，＋图/发送定宽，存指令挪到输入框下方。",
  "history": [
   {
    "versionName": "1.0",
@@ -31,6 +31,10 @@
   {
    "versionName": "1.6",
    "notes": "键盘避让 + 发图片（＋图选图，压缩后发送，气泡显示）"
+  },
+  {
+   "versionName": "1.7",
+   "notes": "聊天输入框布局修复（不再被按钮挤成竖条）"
   }
  ]
 }
