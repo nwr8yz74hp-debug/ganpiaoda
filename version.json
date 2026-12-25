@@ -1,9 +1,16 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": "https://github.com/nwr8yz74hp-debug/ganpiaoda/releases/download/v1.0/ganpiaoda.apk",
-  "notes": "首发：总览/团队/黑板/KPI/档案，粉丝472/800，赚钱项目与魔搭GPU100小时。",
+  "versionCode": 2,
+  "versionName": "1.1",
+  "apkUrl": "https://github.com/nwr8yz74hp-debug/ganpiaoda/releases/download/v1.1/ganpiaoda.apk",
+  "notes": "联动版：指令页发话给羊多力、回信与状态更新、通知提醒。",
   "history": [
-    {"versionName": "1.0", "notes": "首发：五页工作台，深青墨+胡桃木+黄铜，远程数据刷新，应用内更新"}
+    {
+      "versionName": "1.0",
+      "notes": "首发：五页工作台，深青墨+胡桃木+黄铜，远程数据刷新，应用内更新"
+    },
+    {
+      "versionName": "1.1",
+      "notes": "Muse联动：指令发送、状态/回信轮询、后台通知"
+    }
   ]
 }
