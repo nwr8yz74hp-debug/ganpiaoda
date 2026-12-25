@@ -1,8 +1,8 @@
 {
- "versionCode": 9,
- "versionName": "1.8",
- "apkUrl": "https://github.com/nwr8yz74hp-debug/ganpiaoda/releases/download/v1.8/ganpiaoda.apk",
- "notes": "聊天框按老板参考图更新：黑底、胶囊标题羊多力/端到端加密、绿色自己气泡、深灰回信气泡带头像、时间胶囊、回形针+胶囊输入框+绿色上箭头发送。",
+ "versionCode": 10,
+ "versionName": "1.9",
+ "apkUrl": "https://github.com/nwr8yz74hp-debug/ganpiaoda/releases/download/v1.9/ganpiaoda.apk",
+ "notes": "聊天框按参考图样式；修复反复提示更新，直接更新到 v1.9 即可。",
  "history": [
   {
    "versionName": "1.0",
@@ -39,6 +39,10 @@
   {
    "versionName": "1.8",
    "notes": "聊天框换参考图样式（黑底绿泡）"
+  },
+  {
+   "versionName": "1.9",
+   "notes": "更新检查改为读取本机版本号，不再反复提示"
   }
  ]
 }
