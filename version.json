@@ -1,8 +1,8 @@
 {
- "versionCode": 6,
- "versionName": "1.5",
- "apkUrl": "https://github.com/nwr8yz74hp-debug/ganpiaoda/releases/download/v1.5/ganpiaoda.apk",
- "notes": "修复聊天键盘挡住输入框：键盘弹出时输入框自动抬到键盘上方，底部标签栏隐藏，气泡滚到底；收到新回信后输入焦点不丢。",
+ "versionCode": 7,
+ "versionName": "1.6",
+ "apkUrl": "https://github.com/nwr8yz74hp-debug/ganpiaoda/releases/download/v1.6/ganpiaoda.apk",
+ "notes": "键盘不再挡输入框（弹出时输入框自动抬高）；新增发图片：聊天页点「＋图」选图发给羊多力。",
  "history": [
   {
    "versionName": "1.0",
@@ -27,6 +27,10 @@
   {
    "versionName": "1.5",
    "notes": "键盘避让修复：adjustResize + IME insets，输入框不再被键盘挡住"
+  },
+  {
+   "versionName": "1.6",
+   "notes": "键盘避让 + 发图片（＋图选图，压缩后发送，气泡显示）"
   }
  ]
 }
