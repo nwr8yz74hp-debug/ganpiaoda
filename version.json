@@ -1,8 +1,8 @@
 {
- "versionCode": 5,
- "versionName": "1.4",
- "apkUrl": "https://github.com/nwr8yz74hp-debug/ganpiaoda/releases/download/v1.4/ganpiaoda.apk",
- "notes": "修复收不到回信：回信改走 kvdb 实时通道（与发指令同一通道），前台每1秒收到气泡，像微信一样双向对话；去掉导致退回12小时缓存旧数据的 ETag 条件请求。",
+ "versionCode": 6,
+ "versionName": "1.5",
+ "apkUrl": "https://github.com/nwr8yz74hp-debug/ganpiaoda/releases/download/v1.5/ganpiaoda.apk",
+ "notes": "修复聊天键盘挡住输入框：键盘弹出时输入框自动抬到键盘上方，底部标签栏隐藏，气泡滚到底；收到新回信后输入焦点不丢。",
  "history": [
   {
    "versionName": "1.0",
@@ -23,6 +23,10 @@
   {
    "versionName": "1.4",
    "notes": "微信式实时对话修复：kvdb实时回信+1秒气泡"
+  },
+  {
+   "versionName": "1.5",
+   "notes": "键盘避让修复：adjustResize + IME insets，输入框不再被键盘挡住"
   }
  ]
 }
