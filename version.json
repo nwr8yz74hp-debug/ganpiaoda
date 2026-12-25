@@ -1,16 +1,20 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "apkUrl": "https://github.com/nwr8yz74hp-debug/ganpiaoda/releases/download/v1.1/ganpiaoda.apk",
-  "notes": "联动版：指令页发话给羊多力、回信与状态更新、通知提醒。",
-  "history": [
-    {
-      "versionName": "1.0",
-      "notes": "首发：五页工作台，深青墨+胡桃木+黄铜，远程数据刷新，应用内更新"
-    },
-    {
-      "versionName": "1.1",
-      "notes": "Muse联动：指令发送、状态/回信轮询、后台通知"
-    }
-  ]
+ "versionCode": 3,
+ "versionName": "1.2",
+ "apkUrl": "https://github.com/nwr8yz74hp-debug/ganpiaoda/releases/download/v1.2/ganpiaoda.apk",
+ "notes": "指令扩充+自由聊天+办公室实况：10个快捷指令、自定义指令、历史与回信、实况页按纪律显示四人状态。",
+ "history": [
+  {
+   "versionName": "1.0",
+   "notes": "首发：五页工作台，深青墨+胡桃木+黄铜，远程数据刷新，应用内更新"
+  },
+  {
+   "versionName": "1.1",
+   "notes": "Muse联动：指令发送、状态/回信轮询、后台通知"
+  },
+  {
+   "versionName": "1.2",
+   "notes": "快捷指令扩充、自定义保存、聊天、指令历史、办公室实况页"
+  }
+ ]
 }
