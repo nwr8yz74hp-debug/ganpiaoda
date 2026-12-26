@@ -1,8 +1,8 @@
 {
- "versionCode": 10,
- "versionName": "1.9",
- "apkUrl": "https://github.com/nwr8yz74hp-debug/ganpiaoda/releases/download/v1.9/ganpiaoda.apk",
- "notes": "聊天框按参考图样式；修复反复提示更新，直接更新到 v1.9 即可。",
+ "versionCode": 11,
+ "versionName": "2.0",
+ "apkUrl": "https://github.com/nwr8yz74hp-debug/ganpiaoda/releases/download/v2.0/ganpiaoda.apk",
+ "notes": "v2.0 钉钉风焕新：消息/工作台/通讯录/我的四栏，新增待办、考勤打卡、日程提醒、审批、公告、档案检索、全局搜索、未读角标；聊天发图保留，版本号显示修复。",
  "history": [
   {
    "versionName": "1.0",
@@ -43,6 +43,10 @@
   {
    "versionName": "1.9",
    "notes": "更新检查改为读取本机版本号，不再反复提示"
+  },
+  {
+   "versionName": "2.0",
+   "notes": "钉钉风焕新：四栏导航+待办/打卡/日程/审批/公告/搜索/未读角标"
   }
  ]
 }
