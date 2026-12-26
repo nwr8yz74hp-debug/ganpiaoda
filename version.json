@@ -1,8 +1,8 @@
 {
- "versionCode": 11,
- "versionName": "2.0",
- "apkUrl": "https://github.com/nwr8yz74hp-debug/ganpiaoda/releases/download/v2.0/ganpiaoda.apk",
- "notes": "v2.0 钉钉风焕新：消息/工作台/通讯录/我的四栏，新增待办、考勤打卡、日程提醒、审批、公告、档案检索、全局搜索、未读角标；聊天发图保留，版本号显示修复。",
+ "versionCode": 12,
+ "versionName": "2.1",
+ "apkUrl": "https://github.com/nwr8yz74hp-debug/ganpiaoda/releases/download/v2.1/ganpiaoda.apk",
+ "notes": "v2.1 与工作台功能同步：新增工作室邮箱（收件/已发送/草稿/写信）、任务看板、日报周报、会议纪要、签名传签（含手写签名板）、全员群聊派活；审批对齐工作台（新建/批注/重新打开）；通讯录补账号GPD-001~004；档案可申请下载/新建归档。",
  "history": [
   {
    "versionName": "1.0",
@@ -47,6 +47,10 @@
   {
    "versionName": "2.0",
    "notes": "钉钉风焕新：四栏导航+待办/打卡/日程/审批/公告/搜索/未读角标"
+  },
+  {
+   "versionName": "2.1",
+   "notes": "与工作台功能同步：邮箱/任务看板/汇报/纪要/传签/群聊派活，审批对齐"
   }
  ]
 }
