@@ -1,8 +1,8 @@
 {
- "versionCode": 12,
- "versionName": "2.1",
- "apkUrl": "https://github.com/nwr8yz74hp-debug/ganpiaoda/releases/download/v2.1/ganpiaoda.apk",
- "notes": "v2.1 与工作台功能同步：新增工作室邮箱（收件/已发送/草稿/写信）、任务看板、日报周报、会议纪要、签名传签（含手写签名板）、全员群聊派活；审批对齐工作台（新建/批注/重新打开）；通讯录补账号GPD-001~004；档案可申请下载/新建归档。",
+ "versionCode": 13,
+ "versionName": "2.2",
+ "apkUrl": "https://github.com/nwr8yz74hp-debug/ganpiaoda/releases/download/v2.2/ganpiaoda.apk",
+ "notes": "v2.2 新增文件查看与下载：工作台「文件下载」，制度手册/会议纪要/模板等7个文件，PDF逐页预览、Word/PPT文字预览，下载到手机下载文件夹，可用其他应用打开。",
  "history": [
   {
    "versionName": "1.0",
@@ -51,6 +51,10 @@
   {
    "versionName": "2.1",
    "notes": "与工作台功能同步：邮箱/任务看板/汇报/纪要/传签/群聊派活，审批对齐"
+  },
+  {
+   "versionName": "2.2",
+   "notes": "文件查看与下载：列表/PDF逐页预览/Word·PPT文字预览/下载到手机"
   }
  ]
 }
